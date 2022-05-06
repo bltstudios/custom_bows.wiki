@@ -4,6 +4,8 @@
 
 ### Downloading --- This section gives you information on how to download the mod
 
+This mod is not complete yet, so there is currently not a complete version on CurseForge.
+
 ### Updating --- This section gives you information on how to update the mod, and important information on whether or not the update will break worlds from previous updates
 
 ### Starting Out --- This section gives you information on how to start playing with the mod
